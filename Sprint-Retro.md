@@ -25,3 +25,17 @@
 * lack of experience 
 * be more attentive
 * exhaustively define docstrings
+
+# Sprint 3
+
+## What went well
+
+* the best and the greatest team
+* collaboration and communication
+* good teamwork
+
+
+## What needs improvement
+* board (project) organization
+* lack of experience 
+* be more attentive
