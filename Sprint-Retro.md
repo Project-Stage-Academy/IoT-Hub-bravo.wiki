@@ -39,3 +39,18 @@
 * board (project) organization
 * lack of experience 
 * be more attentive
+
+
+# Sprint 4
+
+## What went well
+
+* the best team and the greatest team lead Yaroslav
+* collaboration and communication
+* good teamwork
+
+
+## What needs improvement
+* board (project) organization
+* lack of experience 
+* be more attentive
